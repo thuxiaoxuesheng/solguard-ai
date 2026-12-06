@@ -6,6 +6,7 @@ Built for the [CoinGecko × Superteam Long Tail AI Agents track](https://superte
 
 - **Live deployment:** [https://solguard.kkcareer.top](https://solguard.kkcareer.top)
 - **Live Solana Action (Blink):** `https://solguard.kkcareer.top/api/actions/rebalance` (`actions.json` hosted at root)
+- **Demo walkthrough video (70s 1080p):** [https://x.com/thuxiaoxuesheng/status/2129634382373851248](https://x.com/thuxiaoxuesheng/status/2129634382373851248)
 
 ## Run locally
 
