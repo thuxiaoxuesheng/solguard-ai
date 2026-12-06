@@ -1,0 +1,10 @@
+.env
+.venv/
+.local/
+__pycache__/
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+data/*.sqlite*
+data/*.checkpoint.json
+.DS_Store

@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+if [[ ! -x .venv/bin/python ]]; then
+  python3.12 -m venv .venv
+fi
+.venv/bin/python -m pip install --disable-pip-version-check -q -r requirements.txt
+if [[ ! -s frontend/dist/index.html || "${SOLGUARD_REBUILD:-0}" == 1 ]]; then
+  npm --prefix frontend ci
+  npm --prefix frontend run build
+fi
+exec .venv/bin/uvicorn backend.app:app --host "${SOLGUARD_BIND:-127.0.0.1}" --port "${SOLGUARD_PORT:-8787}"
